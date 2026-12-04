@@ -393,7 +393,7 @@
   <div class="blob blob--amarillo" style="width:26vmax;height:26vmax;right:-11vmax;bottom:-12vmax;opacity:.95" data-parallax="-50"></div>
   <div class="wrap">
     <div class="eyebrow" data-anim>La plataforma</div>
-    <h2 class="title title--sm" data-anim>Un clúster de 3 nodos,<br><span class="accent">armado desde cero</span></h2>
+    <h2 class="title title--sm" data-anim>El clúster de clase,<br><span class="accent">llevado a 3 nodos</span></h2>
     <div class="nodos">
       <div class="nodo-k8s" data-anim>
         <div class="top"><span>k8s-master</span><span class="ready"><span class="dot"></span>Ready</span></div>
@@ -427,7 +427,7 @@
       </div>
     </div>
   </div>
-  <aside class="notas">Rocky Linux 10.2 en VirtualBox, Kubernetes 1.31.14 con Flannel. Versiones fijadas: la instalación es reproducible. App-of-Apps: después de apps/root.yaml no hay más kubectl apply manual.</aside>
+  <aside class="notas">Opción B: el clúster de clase, llevado de 2 a 3 nodos (el tercero es un clon del worker 1). Tiempo: nos ahorró la semana de instalación. Riesgo: ya estaba probado en el curso. Costo: sin VMs nuevas. Control: cada cambio está en pollos-gitops/infra/cluster. Rocky Linux 10.2 en VirtualBox, Kubernetes 1.31.14 con Flannel. Versiones fijadas: la instalación es reproducible. App-of-Apps: después de apps/root.yaml no hay más kubectl apply manual.</aside>
 </section>
 
 <!-- ===================== 10 CI/CD ===================== -->
@@ -525,7 +525,7 @@
         <span class="badge">2b</span><h3>Self-heal</h3>
         <p class="prueba">Alguien escala a mano; Argo CD lo regresa a lo que dice Git.</p>
         <code>kubectl -n tienda scale deploy/svc-lealtad --replicas=5</code>
-        <div class="tiempo"><span>&lt; 1 min</span><b>Git manda</b></div>
+        <div class="tiempo"><span>~5 s</span><b>Git manda</b></div>
       </div>
       <div class="card demo" data-anim>
         <span class="badge">3</span><h3>Caos controlado</h3>
