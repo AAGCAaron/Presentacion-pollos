@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Los Pollos Hermanos — La tienda que nunca deja de vender</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===================== Controles ===================== -->
+<div class="progreso" aria-hidden="true"></div>
+<nav class="puntos" aria-label="Secciones"></nav>
+<div class="contador-slide" aria-live="polite"><b>01</b> / 15</div>
+<aside class="notas-panel" aria-live="polite"><h4>Notas · <span class="notas-titulo"></span></h4><div class="notas-texto"></div></aside>
+
+<!-- ===================== La alita ===================== -->
+<div id="wing" aria-hidden="true">
+  <div id="wing-tilt">
+    <div id="wing-bob">
+      <svg viewBox="0 0 220 220">
+        <defs>
+          <radialGradient id="crust" cx="62%" cy="32%" r="75%">
+            <stop offset="0" stop-color="#FFE25C"/>
+            <stop offset="0.35" stop-color="#FFC700"/>
+            <stop offset="0.75" stop-color="#E0891C"/>
+            <stop offset="1" stop-color="#B5561A"/>
+          </radialGradient>
+        </defs>
+        <!-- sombra de cartel -->
+        <g transform="translate(7 9)" fill="#14110F">
+          <path d="M82 138 L42 178" stroke="#14110F" stroke-width="26" stroke-linecap="round"/>
+          <circle cx="31" cy="171" r="15"/><circle cx="49" cy="189" r="15"/>
+          <path d="M72 152 C 40 122, 52 52, 108 34 C 152 20, 198 50, 194 98 C 190 146, 142 172, 102 168 C 90 167, 80 162, 72 152 Z"/>
+        </g>
+        <!-- hueso -->
+        <path d="M82 138 L42 178" stroke="#14110F" stroke-width="27" stroke-linecap="round"/>
+        <path d="M82 138 L42 178" stroke="#FFFCF4" stroke-width="18" stroke-linecap="round"/>
+        <circle cx="31" cy="171" r="14" fill="#FFFCF4" stroke="#14110F" stroke-width="4.5"/>
+        <circle cx="49" cy="189" r="14" fill="#FFFCF4" stroke="#14110F" stroke-width="4.5"/>
+        <path d="M44 168 L58 180" stroke="#FFFCF4" stroke-width="12" stroke-linecap="round"/>
+        <!-- carne empanizada -->
+        <path d="M72 152 C 40 122, 52 52, 108 34 C 152 20, 198 50, 194 98 C 190 146, 142 172, 102 168 C 90 167, 80 162, 72 152 Z"
+              fill="url(#crust)" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+        <!-- empanizado crujiente -->
+        <g fill="#C8681C" opacity="0.75">
+          <circle cx="88" cy="70" r="6"/><circle cx="76" cy="104" r="5"/><circle cx="96" cy="140" r="6"/>
+          <circle cx="170" cy="120" r="6"/><circle cx="150" cy="148" r="5"/><circle cx="120" cy="150" r="4"/>
+          <circle cx="182" cy="84" r="4"/><circle cx="66" cy="128" r="4"/>
+        </g>
+        <g fill="#FFE25C" opacity="0.9">
+          <circle cx="104" cy="58" r="4"/><circle cx="160" cy="54" r="5"/><circle cx="92" cy="118" r="3.5"/>
+          <circle cx="176" cy="104" r="3"/><circle cx="134" cy="132" r="3.5"/>
+        </g>
+        <!-- chile (picante de la casa) -->
+        <g fill="#B01E28"><circle cx="82" cy="88" r="2.4"/><circle cx="160" cy="136" r="2.4"/><circle cx="112" cy="104" r="2"/><circle cx="186" cy="68" r="2"/><circle cx="104" cy="154" r="2"/></g>
+        <!-- brillo -->
+        <ellipse cx="146" cy="52" rx="22" ry="9" fill="#fff" opacity="0.55" transform="rotate(-18 146 52)"/>
+        <!-- carita -->
+        <g class="ojos">
+          <ellipse cx="128" cy="92" rx="6.5" ry="9" fill="#14110F"/>
+          <ellipse cx="154" cy="90" rx="6.5" ry="9" fill="#14110F"/>
+          <circle cx="130" cy="88" r="2.4" fill="#fff"/><circle cx="156" cy="86" r="2.4" fill="#fff"/>
+        </g>
+        <ellipse cx="116" cy="110" rx="7" ry="4" fill="#B01E28" opacity="0.35"/>
+        <ellipse cx="168" cy="107" rx="7" ry="4" fill="#B01E28" opacity="0.35"/>
+        <path class="boca-feliz" d="M131 108 Q 141 120 152 107" fill="none" stroke="#14110F" stroke-width="4" stroke-linecap="round"/>
+        <path class="boca-triste" d="M131 116 Q 141 106 152 115" fill="none" stroke="#14110F" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ===================== 01 Portada ===================== -->
+<section class="screen hero" id="inicio" data-title="Portada" data-wing="22,2,2.3,-12,0">
+  <div class="hero-disc"></div>
+  <div class="orbit" aria-hidden="true">
+    <div class="orbit-ring">
+      <div class="foto" style="--a:0deg"><img src="assets/menu/alitas-hermanos.jpg" alt=""></div>
+      <div class="foto" style="--a:60deg"><img src="assets/menu/papas-a-la-francesa.jpg" alt=""></div>
+      <div class="foto" style="--a:120deg"><img src="assets/menu/limonada-de-la-casa.jpg" alt=""></div>
+      <div class="foto" style="--a:180deg"><img src="assets/menu/cubeta-familiar.jpg" alt=""></div>
+      <div class="foto" style="--a:240deg"><img src="assets/menu/churros-con-cajeta.jpg" alt=""></div>
+      <div class="foto" style="--a:300deg"><img src="assets/menu/pollo-frito-picante.jpg" alt=""></div>
+    </div>
+  </div>
+  <div class="blob blob--masa" style="width:38vmax;height:38vmax;left:-14vmax;bottom:-20vmax"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-anim>Proyecto Final DevOps 2026</div>
+      <h1 data-anim><span>Los Pollos</span><span class="accent">Hermanos</span></h1>
+      <p class="slogan" data-anim>La tienda en línea que nunca deja de vender.</p>
+      <div class="meta" data-anim>
+        <div class="chips">
+          <span class="chip chip--amarillo">Kubernetes</span>
+          <span class="chip">Tekton</span>
+          <span class="chip">Argo CD</span>
+          <span class="chip">Grafana</span>
+        </div>
+        <span class="mono">Equipo: [Integrante 1] · [Integrante 2] · [Integrante 3]</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><div class="mouse"></div>Baja</div>
+  <aside class="notas">Saludo y presentación del equipo. Una frase: "Les venimos a vender una tienda que no deja de vender". Antes de hablar ya arrancamos la Demo 1 (merge del frontend) y la Demo 3 (commit de caos + k6).</aside>
+</section>
+
+<!-- ===================== 02 Problema ===================== -->
+<section class="screen screen--dark" id="problema" data-title="El problema" data-wing="40,33,0.9,25,1">
+  <div class="blob blob--rojo" style="width:30vmax;height:30vmax;right:-12vmax;top:-12vmax;opacity:.9" data-parallax="60"></div>
+  <div class="blob blob--ring" style="width:46vmax;height:46vmax;right:-20vmax;top:-20vmax;color:var(--papel)"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>El problema</div>
+    <h2 class="title" data-anim>Cada minuto caído<br>es un <span class="accent">pedido perdido</span></h2>
+    <div class="dolores">
+      <div class="dolor" data-anim="caer">
+        <div class="num">01</div>
+        <h3>Se cae en hora pico</h3>
+        <p>Un solo servidor. Si falla a la hora de la comida, nadie puede comprar.</p>
+      </div>
+      <div class="dolor" data-anim="caer">
+        <div class="num">02</div>
+        <h3>Desplegar da miedo</h3>
+        <p>Cambios a mano en el servidor, sin historial y sin forma fácil de regresar.</p>
+      </div>
+      <div class="dolor" data-anim="caer">
+        <div class="num">03</div>
+        <h3>Nadie sabe qué pasó</h3>
+        <p>Nos enteramos cuando el cliente se queja, no cuando empieza la falla.</p>
+      </div>
+    </div>
+    <div class="error-ticket" data-anim>✕ 502 Bad Gateway · 14:07 · 37 carritos abandonados</div>
+  </div>
+  <aside class="notas">Ponerse en el lugar del dueño del restaurante: hora pico, servidor caído, despliegues manuales y cero visibilidad. El ticket de 502 es ilustrativo, no un dato medido.</aside>
+</section>
+
+<!-- ===================== 03 Solución ===================== -->
+<section class="screen" id="solucion" data-title="La solución" data-wing="38,-28,1.1,-20,0">
+  <div class="blob blob--amarillo" style="width:34vmax;height:34vmax;left:-16vmax;bottom:-18vmax" data-parallax="-50"></div>
+  <div class="blob blob--ring" style="width:50vmax;height:50vmax;left:-24vmax;bottom:-26vmax;color:var(--carbon)"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>La solución</div>
+    <h2 class="title" data-anim>Una tienda que<br><span class="accent">nunca deja de vender</span></h2>
+    <div class="promesas">
+      <div class="card promesa" data-anim>
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="#14110F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h3>Sigue vendiendo</h3>
+        <p>Si se cae la cocina o el programa de puntos, el checkout sigue cobrando. Réplicas y autorreparación.</p>
+      </div>
+      <div class="card promesa" data-anim>
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="#14110F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+        <h3>Se despliega sola</h3>
+        <p>Un commit llega a producción sin tocar el servidor. Git es la única fuente de verdad.</p>
+      </div>
+      <div class="card promesa" data-anim>
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="#14110F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Se ve todo</h3>
+        <p>Métricas, logs y trazas enlazados. Si algo falla, Telegram avisa antes que el cliente.</p>
+      </div>
+    </div>
+    <div class="cinta" data-anim>Tekton <b>construye</b> · Argo CD <b>despliega</b></div>
+  </div>
+  <aside class="notas">Las tres promesas son el hilo de toda la presentación: cada demo prueba una. "Tekton construye, Argo CD despliega" es la frase que el profesor debe recordar.</aside>
+</section>
+
+<!-- ===================== 04 Menú ===================== -->
+<section class="screen screen--masa" id="menu" data-title="El menú" data-wing="43,38,0.7,10,0">
+  <div class="blob blob--amarillo" style="width:26vmax;height:26vmax;right:-10vmax;top:-12vmax" data-parallax="50"></div>
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <div class="eyebrow" data-anim>Nuestro menú</div>
+        <h2 class="title" data-anim>24 platillos,<br><span class="accent">4 categorías</span></h2>
+      </div>
+      <p class="lead" data-anim style="max-width:22em">Precios en pesos, envío "Para llevar" o "A domicilio" y fotos servidas desde la propia tienda: no depende de internet.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="categoria" data-anim>
+        <h3>Entradas</h3><div class="rango">$45 – $119</div>
+        <div class="platos">
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/alitas-hermanos.jpg" alt="Alitas Hermanos"></div><span class="precio">$119</span><span class="nombre">Alitas Hermanos (6 pz)</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/papas-a-la-francesa.jpg" alt="Papas a la francesa"></div><span class="precio">$59</span><span class="nombre">Papas a la francesa</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/aros-de-cebolla.jpg" alt="Aros de cebolla"></div><span class="precio">$69</span><span class="nombre">Aros de cebolla</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/ensalada-de-col.jpg" alt="Ensalada de col"></div><span class="precio">$45</span><span class="nombre">Ensalada de col</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/elote-asado.jpg" alt="Elote asado"></div><span class="precio">$49</span><span class="nombre">Elote asado</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/pure-con-gravy.jpg" alt="Puré con gravy"></div><span class="precio">$55</span><span class="nombre">Puré con gravy</span></div>
+        </div>
+      </div>
+      <div class="categoria" data-anim>
+        <h3>Platos fuertes</h3><div class="rango">$129 – $429</div>
+        <div class="platos">
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/pollo-frito-clasico.jpg" alt="Pollo frito clásico"></div><span class="precio">$139</span><span class="nombre">Pollo frito clásico (2 pz)</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/pollo-frito-picante.jpg" alt="Pollo frito picante"></div><span class="precio">$149</span><span class="nombre">Pollo frito picante (2 pz)</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/cubeta-familiar.jpg" alt="Cubeta familiar"></div><span class="precio">$429</span><span class="nombre">Cubeta familiar (8 pz)</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/sandwich-de-pollo.jpg" alt="Sándwich de pollo crujiente"></div><span class="precio">$129</span><span class="nombre">Sándwich de pollo crujiente</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/tiras-de-pollo.jpg" alt="Tiras de pollo"></div><span class="precio">$135</span><span class="nombre">Tiras de pollo (5 pz)</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/combo-hermanos.jpg" alt="Combo Hermanos"></div><span class="precio">$199</span><span class="nombre">Combo Hermanos</span></div>
+        </div>
+      </div>
+      <div class="categoria" data-anim>
+        <h3>Bebidas</h3><div class="rango">$35 – $39</div>
+        <div class="platos">
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/limonada-de-la-casa.jpg" alt="Limonada de la casa"></div><span class="precio">$39</span><span class="nombre">Limonada de la casa</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/horchata.jpg" alt="Horchata"></div><span class="precio">$39</span><span class="nombre">Horchata</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/agua-de-jamaica.jpg" alt="Agua de jamaica"></div><span class="precio">$39</span><span class="nombre">Agua de jamaica</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/refresco-600-ml.jpg" alt="Refresco 600 ml"></div><span class="precio">$35</span><span class="nombre">Refresco 600 ml</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/te-helado.jpg" alt="Té helado"></div><span class="precio">$39</span><span class="nombre">Té helado</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/cafe-americano.jpg" alt="Café americano"></div><span class="precio">$35</span><span class="nombre">Café americano</span></div>
+        </div>
+      </div>
+      <div class="categoria" data-anim>
+        <h3>Postres</h3><div class="rango">$45 – $69</div>
+        <div class="platos">
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/pay-de-limon.jpg" alt="Pay de limón"></div><span class="precio">$59</span><span class="nombre">Pay de limón</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/brownie-con-helado.jpg" alt="Brownie con helado"></div><span class="precio">$69</span><span class="nombre">Brownie con helado</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/churros-con-cajeta.jpg" alt="Churros con cajeta"></div><span class="precio">$55</span><span class="nombre">Churros con cajeta</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/flan-napolitano.jpg" alt="Flan napolitano"></div><span class="precio">$55</span><span class="nombre">Flan napolitano</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/helado-de-vainilla.jpg" alt="Helado de vainilla"></div><span class="precio">$45</span><span class="nombre">Helado de vainilla</span></div>
+          <div class="plato" data-anim="pop"><div class="foto"><img src="assets/menu/galleta-gigante.jpg" alt="Galleta gigante"></div><span class="precio">$45</span><span class="nombre">Galleta gigante</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notas">El seed de Medusa crea todo esto solo: región México (MXN), 4 categorías, 24 platillos, envío y pago manual. Pasar el mouse sobre una foto muestra el nombre.</aside>
+</section>
+
+<!-- ===================== 05 Recorrido ===================== -->
+<section class="screen" id="recorrido" data-title="El recorrido" data-wing="8,37,0.8,-15,0">
+  <div class="blob blob--rojo" style="width:24vmax;height:24vmax;right:-10vmax;bottom:-10vmax" data-parallax="-50"></div>
+  <div class="blob blob--ring" style="width:38vmax;height:38vmax;right:-17vmax;bottom:-17vmax;color:var(--rojo)"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>La experiencia del cliente</div>
+    <h2 class="title" data-anim>Del antojo a la puerta,<br><span class="accent">en 4 pasos</span></h2>
+    <div class="pasos">
+      <div class="card paso" data-anim>
+        <div class="foto"><img src="assets/menu/combo-hermanos.jpg" alt=""></div>
+        <div class="n">01</div><h3>Menú</h3><p>Catálogo con categorías y precios, servido por Medusa.</p>
+      </div>
+      <div class="card paso" data-anim>
+        <div class="foto"><img src="assets/menu/papas-a-la-francesa.jpg" alt=""></div>
+        <div class="n">02</div><h3>Carrito</h3><p>Se guarda en Redis: sobrevive aunque cambie de réplica.</p>
+      </div>
+      <div class="card paso" data-anim>
+        <div class="foto"><img src="assets/menu/limonada-de-la-casa.jpg" alt=""></div>
+        <div class="n">03</div><h3>Checkout</h3><p>Para llevar ($0) o a domicilio ($35). Pago manual.</p>
+      </div>
+      <div class="card paso" data-anim>
+        <div class="foto"><img src="assets/menu/cubeta-familiar.jpg" alt=""></div>
+        <div class="n">04</div><h3>Seguimiento</h3><p>"¿Dónde está mi pedido?" en vivo desde la cocina, más puntos.</p>
+      </div>
+    </div>
+    <div class="tracker" data-anim>
+      <div class="tracker-bar"><div class="tracker-fill"></div></div>
+      <div class="tracker-estados"><span>recibido</span><span>preparando</span><span>listo</span><span>entregado</span></div>
+    </div>
+    <div class="chips" style="margin-top:1.4em" data-anim>
+      <span class="chip chip--amarillo">1 punto por cada $10 MXN</span>
+      <span class="chip">Pedido #1042 · $318 → 31 puntos</span>
+    </div>
+  </div>
+  <aside class="notas">Recorrer la tienda en vivo si da tiempo (pollos.192.168.56.101.nip.io). La barra muestra los estados reales de svc-cocina. Lealtad da floor(total / 10) puntos.</aside>
+</section>
+
+<!-- ===================== 06 Arquitectura ===================== -->
+<section class="screen" id="arquitectura" data-title="Arquitectura" data-wing="44,-38,0.6,20,0">
+  <div class="wrap">
+    <div class="eyebrow" data-anim>Cómo funciona por dentro</div>
+    <h2 class="title title--sm" data-anim>4 microservicios, <span class="accent">una sola cocina</span></h2>
+
+    <svg class="arq" viewBox="0 20 1200 510" role="img" aria-label="Diagrama de arquitectura">
+      <!-- flujos síncronos -->
+      <path class="flujo draw" d="M140 250 H180"/>
+      <path class="flujo draw" d="M310 250 H350"/>
+      <path class="flujo draw" d="M500 235 C 530 235 530 120 560 120"/>
+      <path class="flujo draw" d="M740 115 H900"/>
+      <path class="flujo draw" d="M500 262 H900"/>
+      <path class="flujo draw" d="M1035 230 V 200"/>
+      <path class="flujo draw" d="M1170 460 H1188 V 115 H1170"/>
+      <!-- flujos asíncronos -->
+      <path class="flujo-async" d="M650 160 V 330"/>
+      <path class="flujo-async" d="M650 400 V 430"/>
+      <path class="flujo-async" d="M740 470 C 820 470 820 295 900 295"/>
+      <path class="flujo-async" d="M740 480 C 800 480 840 460 900 460"/>
+
+      <!-- etiquetas -->
+      <text class="etiqueta" x="560" y="254">GET /comandas/:id</text>
+      <text class="etiqueta" x="664" y="312">order.placed</text>
+      <text class="etiqueta" x="770" y="380">POST /comandas</text>
+      <text class="etiqueta" x="770" y="500">POST /puntos</text>
+
+      <!-- nodos -->
+      <g class="nodo" data-anim="nodo"><rect class="sombra" x="20" y="216" width="120" height="80" rx="12"/><rect x="20" y="210" width="120" height="80" rx="12"/><text class="t-nombre" x="80" y="246" text-anchor="middle">Cliente</text><text class="t-sub" x="80" y="268" text-anchor="middle">navegador</text></g>
+      <g class="nodo" data-anim="nodo"><rect class="sombra" x="180" y="216" width="130" height="80" rx="12"/><rect x="180" y="210" width="130" height="80" rx="12"/><text class="t-nombre" x="245" y="246" text-anchor="middle">Ingress</text><text class="t-sub" x="245" y="268" text-anchor="middle">nginx · nip.io</text></g>
+      <g class="nodo is-amarillo" data-anim="nodo"><rect class="sombra" x="350" y="216" width="150" height="80" rx="12"/><rect x="350" y="210" width="150" height="80" rx="12"/><text class="t-nombre" x="425" y="246" text-anchor="middle">frontend</text><text class="t-sub" x="425" y="268" text-anchor="middle">Next.js · ×2 · HPA</text></g>
+      <g class="nodo is-rojo" data-anim="nodo"><rect class="sombra" x="560" y="86" width="180" height="74" rx="12"/><rect x="560" y="80" width="180" height="74" rx="12"/><text class="t-nombre" x="650" y="113" text-anchor="middle">svc-tienda</text><text class="t-sub" x="650" y="135" text-anchor="middle">Medusa 2.23.1 · ×2</text></g>
+      <g class="nodo" data-anim="nodo"><rect class="sombra" x="560" y="336" width="180" height="64" rx="12"/><rect x="560" y="330" width="180" height="64" rx="12"/><text class="t-nombre" x="650" y="358" text-anchor="middle">Redis 7.4</text><text class="t-sub" x="650" y="378" text-anchor="middle">eventos · sesiones</text></g>
+      <g class="nodo" data-anim="nodo"><rect class="sombra" x="560" y="436" width="180" height="74" rx="12"/><rect x="560" y="430" width="180" height="74" rx="12"/><text class="t-nombre" x="650" y="462" text-anchor="middle">worker</text><text class="t-sub" x="650" y="484" text-anchor="middle">subscriber · ×1</text></g>
+      <g class="nodo is-carbon" data-anim="nodo"><rect class="sombra" x="900" y="46" width="270" height="154" rx="12"/><rect x="900" y="40" width="270" height="154" rx="12"/><text class="t-nombre" x="1035" y="76" text-anchor="middle">PostgreSQL 16</text><text class="t-sub" x="1035" y="96" text-anchor="middle">1 servidor · 3 esquemas · PVC 5 Gi</text></g>
+      <g data-anim="nodo">
+        <rect x="914" y="116" width="76" height="58" rx="8" fill="#B01E28" stroke="#FFFCF4" stroke-width="2"/><text x="952" y="150" text-anchor="middle" style="fill:#fff;font-family:var(--f-mono);font-size:13px">medusa</text>
+        <rect x="997" y="116" width="76" height="58" rx="8" fill="#FFC700" stroke="#FFFCF4" stroke-width="2"/><text x="1035" y="150" text-anchor="middle" style="font-family:var(--f-mono);font-size:13px">cocina</text>
+        <rect x="1080" y="116" width="76" height="58" rx="8" fill="#FFFCF4" stroke="#FFFCF4" stroke-width="2"/><text x="1118" y="150" text-anchor="middle" style="font-family:var(--f-mono);font-size:13px">lealtad</text>
+      </g>
+      <g class="nodo is-amarillo" data-anim="nodo"><rect class="sombra" x="900" y="236" width="270" height="74" rx="12"/><rect x="900" y="230" width="270" height="74" rx="12"/><text class="t-nombre" x="1035" y="263" text-anchor="middle">svc-cocina</text><text class="t-sub" x="1035" y="285" text-anchor="middle">Fastify · comandas · ×2</text></g>
+      <g class="nodo" data-anim="nodo"><rect class="sombra" x="900" y="426" width="270" height="74" rx="12"/><rect x="900" y="420" width="270" height="74" rx="12"/><text class="t-nombre" x="1035" y="453" text-anchor="middle">svc-lealtad</text><text class="t-sub" x="1035" y="475" text-anchor="middle">Fastify · puntos · ×1</text></g>
+
+      <!-- paquetes que viajan -->
+      <circle class="paquete" r="9">
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M80 250 H500 C 530 235 530 120 560 120 H740 H1000"/>
+      </circle>
+      <circle class="paquete" r="8" style="fill:#B01E28">
+        <animateMotion dur="3.6s" repeatCount="indefinite" begin="1.2s" path="M650 154 V 470 H740 C 820 470 820 295 900 295 H1000"/>
+      </circle>
+    </svg>
+
+    <div class="leyenda" data-anim>
+      <span><i></i>Síncrono: el cliente espera (checkout, seguimiento)</span>
+      <span><i class="async"></i>Asíncrono: por evento, el cliente no espera</span>
+    </div>
+  </div>
+  <aside class="notas">Flujo rojo: compra síncrona frontend → svc-tienda → Postgres. Línea punteada: al confirmar, Medusa publica order.placed en Redis; el worker avisa a cocina y lealtad. Cada servicio tiene su esquema y su usuario: nadie toca los datos de otro.</aside>
+</section>
+
+<!-- ===================== 07 Resiliencia ===================== -->
+<section class="screen screen--masa" id="resiliencia" data-title="Nunca deja de vender" data-wing="-42,37,0.85,-10,0">
+  <div class="blob blob--amarillo" style="width:30vmax;height:30vmax;right:-12vmax;top:-14vmax" data-parallax="50"></div>
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow" data-anim>Por qué microservicios</div>
+      <h2 class="title title--sm" data-anim>Si la cocina se cae,<br><span class="accent">la caja sigue cobrando</span></h2>
+      <ul class="lista">
+        <li data-anim><span class="check">2s</span><span><b>Timeout de 2 s</b> por llamada: un servicio lento no congela la compra.</span></li>
+        <li data-anim><span class="check">3×</span><span><b>3 reintentos con backoff</b> exponencial antes de rendirse.</span></li>
+        <li data-anim><span class="check">ID</span><span><b>Idempotencia por orderId</b>: un reintento nunca duplica comandas ni puntos.</span></li>
+        <li data-anim><span class="check">!</span><span>El error queda en el log <b>con su trace_id</b>, y el pedido nunca se revierte.</span></li>
+      </ul>
+    </div>
+    <div class="sim" data-anim>
+      <div class="sim-fila">
+        <div class="card"><b>Checkout</b><span class="mono">svc-tienda</span><span class="estado">200 OK</span></div>
+        <div class="contador" title="pedidos confirmados"><span class="sim-pedidos">128</span></div>
+      </div>
+      <div class="sim-fila">
+        <div class="card sim-cocina"><b>Cocina</b><span class="mono">svc-cocina</span><span class="estado">200 OK</span></div>
+        <div class="reintentos"><span>1</span><span>2</span><span>3</span></div>
+      </div>
+      <div class="sim-fila">
+        <div class="card"><b>Lealtad</b><span class="mono">svc-lealtad</span><span class="estado">200 OK</span></div>
+        <div style="width:5.6em"></div>
+      </div>
+      <div class="log"><span class="sim-log"></span></div>
+    </div>
+  </div>
+  <aside class="notas">Este es el argumento central de "por qué microservicios": la venta (svc-tienda) no depende de cocina ni de lealtad. La simulación muestra a cocina cayéndose, los 3 reintentos y el log de error, mientras el contador de pedidos sigue subiendo.</aside>
+</section>
+
+<!-- ===================== 08 Node.js ===================== -->
+<section class="screen" id="node" data-title="Por qué Node.js" data-wing="43,37,0.8,15,0">
+  <div class="blob blob--masa" style="width:36vmax;height:36vmax;left:-16vmax;top:-16vmax" data-parallax="-40"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>Decisión técnica</div>
+    <h2 class="title title--sm" data-anim>¿Por qué <span class="accent">Node.js</span> y no Python?</h2>
+    <div class="versus">
+      <div class="card ganador" data-anim>
+        <span class="sello">Elegido</span>
+        <h3>Node.js 22 + TypeScript · Medusa</h3>
+        <ul>
+          <li><span>✔</span><span><b>Un solo lenguaje</b> en los 4 servicios: un toolchain, un SDK de OpenTelemetry, una forma de probar.</span></li>
+          <li><span>✔</span><span><b>Medusa trae el e-commerce completo</b>: carrito, checkout, pedidos y panel de admin.</span></li>
+          <li><span>✔</span><span><b>Observabilidad madura</b>: prom-client, auto-instrumentación OTel y trace_id en pino.</span></li>
+        </ul>
+      </div>
+      <div class="card perdedor" data-anim>
+        <span class="sello">Descartado</span>
+        <h3>Python · Saleor (Django)</h3>
+        <ul>
+          <li><span>✕</span><span>GraphQL-first y más pesado de operar.</span></li>
+          <li><span>✕</span><span>Dos lenguajes en el sistema: dos toolchains y dos SDKs de trazas.</span></li>
+          <li><span>✕</span><span>El storefront seguiría siendo Node: no evita mezclar.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="costo" data-anim><span class="chip chip--rojo">Lo que nos costó</span>La imagen de Medusa pesa ~1 GB y su build es lento. Lo mitigamos con caché de capas en Docker Hub.</div>
+  </div>
+  <aside class="notas">El enunciado sugiere Python y permite otro lenguaje si se justifica: esta es la justificación. Ser honestos con el costo: la imagen pesada.</aside>
+</section>
+
+<!-- ===================== 09 Plataforma ===================== -->
+<section class="screen screen--dark" id="plataforma" data-title="La plataforma" data-wing="-44,40,0.75,-25,0">
+  <div class="blob blob--amarillo" style="width:26vmax;height:26vmax;right:-11vmax;bottom:-12vmax;opacity:.95" data-parallax="-50"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>La plataforma</div>
+    <h2 class="title title--sm" data-anim>Un clúster de 3 nodos,<br><span class="accent">armado desde cero</span></h2>
+    <div class="nodos">
+      <div class="nodo-k8s" data-anim>
+        <div class="top"><span>k8s-master</span><span class="ready"><span class="dot"></span>Ready</span></div>
+        <h3>Control plane</h3>
+        <p>API, etcd y scheduler. También sirve el NFS de los volúmenes.</p>
+        <div class="spec">3 GB · 2 vCPU · 192.168.56.102</div>
+      </div>
+      <div class="nodo-k8s" data-anim>
+        <div class="top"><span>k8s-worker1</span><span class="ready"><span class="dot"></span>Ready</span></div>
+        <h3>Tienda + Ingress</h3>
+        <p>Pods de la tienda, Ingress (IP de nip.io) y builds de Tekton.</p>
+        <div class="spec">5 GB · 3 vCPU · 192.168.56.101</div>
+      </div>
+      <div class="nodo-k8s" data-anim>
+        <div class="top"><span>k8s-worker2</span><span class="ready"><span class="dot"></span>Ready</span></div>
+        <h3>Monitoreo</h3>
+        <p>Prometheus, Grafana, Loki, Tempo y réplicas de la tienda.</p>
+        <div class="spec">5 GB · 3 vCPU · 192.168.56.103</div>
+      </div>
+    </div>
+    <div class="pilares">
+      <div class="pilar" data-anim><b>NFS</b>StorageClass por defecto; 6 PVC en Bound.</div>
+      <div class="pilar" data-anim><b>Ingress</b>tienda, admin, Grafana, Argo CD y Tekton en nip.io.</div>
+      <div class="pilar" data-anim><b>Sealed Secrets</b>Secretos cifrados: se pueden subir a Git.</div>
+      <div class="pilar" data-anim><b>App-of-Apps</b>Un solo kubectl apply; lo demás lo instala Argo CD.</div>
+    </div>
+    <div class="marquee" data-anim>
+      <div class="marquee-track">
+        <span class="chip">Kubernetes <b>1.31</b></span><span class="chip">Tekton <b>v0.62.9</b></span><span class="chip">Triggers <b>v0.29.2</b></span><span class="chip">Argo CD <b>v2.14.21</b></span><span class="chip">kube-prometheus-stack <b>72.9.1</b></span><span class="chip">Loki <b>6.55.0</b></span><span class="chip">Tempo <b>1.24.4</b></span><span class="chip">Alloy <b>1.16.0</b></span><span class="chip">Sealed Secrets <b>2.22.0</b></span><span class="chip">Kaniko <b>v1.23.2</b></span><span class="chip">PostgreSQL <b>16</b></span><span class="chip">Redis <b>7.4</b></span><span class="chip">Node.js <b>22</b></span><span class="chip">Medusa <b>2.23.1</b></span>
+        <span class="chip">Kubernetes <b>1.31</b></span><span class="chip">Tekton <b>v0.62.9</b></span><span class="chip">Triggers <b>v0.29.2</b></span><span class="chip">Argo CD <b>v2.14.21</b></span><span class="chip">kube-prometheus-stack <b>72.9.1</b></span><span class="chip">Loki <b>6.55.0</b></span><span class="chip">Tempo <b>1.24.4</b></span><span class="chip">Alloy <b>1.16.0</b></span><span class="chip">Sealed Secrets <b>2.22.0</b></span><span class="chip">Kaniko <b>v1.23.2</b></span><span class="chip">PostgreSQL <b>16</b></span><span class="chip">Redis <b>7.4</b></span><span class="chip">Node.js <b>22</b></span><span class="chip">Medusa <b>2.23.1</b></span>
+      </div>
+    </div>
+  </div>
+  <aside class="notas">Rocky Linux 10.2 en VirtualBox, Kubernetes 1.31.14 con Flannel. Versiones fijadas: la instalación es reproducible. App-of-Apps: después de apps/root.yaml no hay más kubectl apply manual.</aside>
+</section>
+
+<!-- ===================== 10 CI/CD ===================== -->
+<section class="screen" id="cicd" data-title="Commit a producción" data-wing="43,-37,0.75,10,0">
+  <div class="blob blob--rojo" style="width:22vmax;height:22vmax;left:-9vmax;bottom:-9vmax" data-parallax="-50"></div>
+  <div class="blob blob--ring" style="width:36vmax;height:36vmax;left:-16vmax;bottom:-16vmax;color:var(--rojo)"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>CI/CD con GitOps</div>
+    <h2 class="title title--sm" data-anim>De un commit a la tienda,<br><span class="accent">sin tocar el servidor</span></h2>
+    <div class="pipe" data-anim>
+      <div class="pipe-track"></div>
+      <div class="pipe-paquete"></div>
+      <div class="pipe-steps">
+        <div class="pipe-step"><div class="bola">GIT</div><h4>git push</h4><p>pollos-app · main</p></div>
+        <div class="pipe-step"><div class="bola">SMEE</div><h4>Webhook</h4><p>smee.io → gosmee, sin abrir puertos</p></div>
+        <div class="pipe-step pipe-tekton"><div class="bola">TKN</div><h4>Tekton</h4>
+          <div class="tekton-tareas"><span>clone</span><span>test</span><span>kaniko</span><span>gitops</span></div></div>
+        <div class="pipe-step"><div class="bola">HUB</div><h4>Docker Hub</h4><p>pollos-frontend:&lt;SHA&gt;</p></div>
+        <div class="pipe-step"><div class="bola">OPS</div><h4>pollos-gitops</h4><p>ci(frontend): &lt;SHA&gt;</p></div>
+        <div class="pipe-step"><div class="bola">ARGO</div><h4>Argo CD</h4><p>sync con sync-waves</p></div>
+        <div class="pipe-step"><div class="bola">K8S</div><h4>En vivo</h4><p>pods nuevos, sin downtime</p></div>
+      </div>
+    </div>
+    <div class="garantias">
+      <div class="card" data-anim><h3>Nunca :latest</h3><p>Cada imagen lleva el SHA de su commit: sabemos exactamente qué corre y podemos regresar.</p></div>
+      <div class="card" data-anim><h3>Solo lo que cambió</h3><p>Un filtro CEL por servicio: si tocas el frontend, solo se construye el frontend.</p></div>
+      <div class="card" data-anim><h3>Orden de arranque</h3><p>Sync-waves: secretos → BD → migración → backend → frontend.</p></div>
+    </div>
+  </div>
+  <aside class="notas">Este es el recorrido de la Demo 1, que arrancamos al inicio. Tekton nunca hace commit a pollos-app (evita bucles): solo cambia el tag en pollos-gitops. Tiempo real: ~10 min por la red de las VMs.</aside>
+</section>
+
+<!-- ===================== 11 Observabilidad ===================== -->
+<section class="screen screen--dark" id="observabilidad" data-title="Lo vemos todo" data-wing="6,40,0.75,20,0">
+  <div class="blob blob--rojo" style="width:24vmax;height:24vmax;right:-10vmax;top:-11vmax;opacity:.9" data-parallax="50"></div>
+  <div class="wrap obs">
+    <div>
+      <div class="eyebrow" data-anim>Observabilidad</div>
+      <h2 class="title title--sm" data-anim>Si algo falla,<br><span class="accent">nos enteramos primero</span></h2>
+      <div class="senales">
+        <div class="senal" data-anim><span class="ic">M</span><span><b>Métricas</b><small>/metrics de cada servicio · pedidos por minuto</small></span><span class="destino">Prometheus</span></div>
+        <div class="senal" data-anim><span class="ic">L</span><span><b>Logs JSON</b><small>con trace_id · Alloy los recolecta</small></span><span class="destino">Loki</span></div>
+        <div class="senal" data-anim><span class="ic">T</span><span><b>Trazas</b><small>OpenTelemetry · frontend → backend → BD</small></span><span class="destino">Tempo</span></div>
+      </div>
+      <table class="comparativa" data-anim>
+        <thead><tr><th></th><th>Nuestro stack (Grafana)</th><th>Proyecto 3 (OpenSearch + Jaeger)</th></tr></thead>
+        <tbody>
+          <tr><td>RAM</td><td>~1.5 GiB</td><td>varios GiB</td></tr>
+          <tr><td>Interfaces</td><td>1 (Grafana)</td><td>2</td></tr>
+          <tr><td>Log → traza</td><td>1 clic, nativo</td><td>manual</td></tr>
+          <tr><td>Costo</td><td style="color:#ffb4b9">sin búsqueda full-text</td><td>full-text indexado</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="telefono" data-anim>
+      <div class="barra"><span class="avatar">PH</span><span><b>Pollos · Alertas</b><small>bot de Alertmanager</small></span></div>
+      <div class="chat">
+        <div class="msg msg-fire">
+          <div class="h fire">🔥 [FIRING] Errores5xxAltos</div>
+          Severidad: critical<br>Namespace: tienda<br>Servicio: svc-cocina<br>Detalle: 31% de respuestas 5xx en 5 min
+          <time>14:12</time>
+        </div>
+        <div class="escribiendo">Alertmanager está escribiendo…</div>
+        <div class="msg msg-ok">
+          <div class="h ok">✅ [RESOLVED] Errores5xxAltos</div>
+          Servicio: svc-cocina · tienda<br>Volvió a la normalidad tras el git revert.
+          <time>14:24</time>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notas">6 alertas: MicroservicioCaido, PodReiniciandose, NodoNotReady, DiscoArriba80 (incluye el NFS), Errores5xxAltos y SinPedidosEnHorario. En Loki solo indexamos namespace, service y level; el trace_id va en el cuerpo del log. Comparar con el Proyecto 3 aquí.</aside>
+</section>
+
+<!-- ===================== 12 Demos ===================== -->
+<section class="screen" id="demos" data-title="Las demos" data-wing="43,38,0.8,-10,0">
+  <div class="blob blob--amarillo" style="width:26vmax;height:26vmax;left:-11vmax;top:-12vmax" data-parallax="-50"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>En vivo</div>
+    <h2 class="title title--sm" data-anim>No les contamos,<br><span class="accent">se los mostramos</span></h2>
+    <div class="demos">
+      <div class="card demo" data-anim>
+        <span class="badge">1</span><h3>Commit → producción</h3>
+        <p class="prueba">Un cambio en el frontend llega solo a la tienda.</p>
+        <code>merge → PipelineRun → ci(frontend): SHA → Argo CD</code>
+        <div class="tiempo"><span>~10 min</span><b>Se despliega sola</b></div>
+      </div>
+      <div class="card demo" data-anim>
+        <span class="badge">2a</span><h3>Persistencia</h3>
+        <p class="prueba">Borramos la base de datos… y los pedidos siguen ahí.</p>
+        <code>kubectl -n tienda delete pod postgres-0</code>
+        <div class="tiempo"><span>~7 s</span><b>No perdemos datos</b></div>
+      </div>
+      <div class="card demo" data-anim>
+        <span class="badge">2b</span><h3>Self-heal</h3>
+        <p class="prueba">Alguien escala a mano; Argo CD lo regresa a lo que dice Git.</p>
+        <code>kubectl -n tienda scale deploy/svc-lealtad --replicas=5</code>
+        <div class="tiempo"><span>&lt; 1 min</span><b>Git manda</b></div>
+      </div>
+      <div class="card demo" data-anim>
+        <span class="badge">3</span><h3>Caos controlado</h3>
+        <p class="prueba">30% de errores en cocina: Grafana → Loki → Tempo → Telegram.</p>
+        <code>CHAOS_ERROR_RATE: "0.3"  # commit en pollos-gitops</code>
+        <div class="tiempo"><span>~6 min</span><b>Se ve todo</b></div>
+      </div>
+    </div>
+    <div class="orden" data-anim>
+      <span class="chip chip--rojo">Min 0: arrancan Demo 1 y Demo 3</span>→
+      <span class="chip">Marca y tienda</span>→
+      <span class="chip">Demo 2a + 2b</span>→
+      <span class="chip">Demo 3</span>→
+      <span class="chip">Revert → RESOLVED</span>→
+      <span class="chip chip--verde">Demo 1 terminada</span>
+    </div>
+  </div>
+  <aside class="notas">Cada demo prueba una promesa. Demo 1 y 3 tardan, por eso arrancan en el minuto 0. Si smee.io falla: PipelineRun manual. Si falla la red: video de respaldo.</aside>
+</section>
+
+<!-- ===================== 13 Números ===================== -->
+<section class="screen screen--rojo" id="numeros" data-title="Los números" data-wing="41,-34,1,370,0">
+  <div class="blob blob--ring" style="width:60vmax;height:60vmax;left:-30vmax;bottom:-34vmax;color:var(--papel)"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>Medido en nuestro clúster</div>
+    <h2 class="title title--sm" data-anim>Los números<br><span class="accent">no mienten</span></h2>
+    <div class="numeros">
+      <div class="numero" data-anim><div class="valor"><span data-count="7">0</span><small> s</small></div><p>postgres-0 borrado y de vuelta, con todos los pedidos.</p></div>
+      <div class="numero" data-anim><div class="valor"><small>~</small><span data-count="10">0</span><small> min</small></div><p>de un commit a la tienda en producción, sin tocar el clúster.</p></div>
+      <div class="numero" data-anim><div class="valor"><small>~</small><span data-count="6">0</span><small> min</small></div><p>de la falla al aviso en Telegram.</p></div>
+      <div class="numero" data-anim><div class="valor"><small>~</small><span data-count="1">0</span><small> min</small></div><p>de un cambio de configuración en Git al clúster.</p></div>
+      <div class="numero" data-anim><div class="valor"><span data-count="0">0</span></div><p>secretos en texto plano en Git: todo va cifrado.</p></div>
+      <div class="numero" data-anim><div class="valor"><span data-count="6">0</span></div><p>alertas que llegan a Telegram, con FIRING y RESOLVED.</p></div>
+      <div class="numero" data-anim><div class="valor"><span data-count="3">0</span></div><p>dashboards: infraestructura, aplicación y negocio.</p></div>
+      <div class="numero" data-anim><div class="valor"><span data-count="2">0</span><small>–5</small></div><p>réplicas del frontend con autoescalado (HPA) bajo carga de k6.</p></div>
+    </div>
+  </div>
+  <aside class="notas">Todos son datos medidos en ensayos, no promesas. Si el profesor pregunta por la meta de 2:30 en la Demo 1: no se alcanzó porque Kaniko baja capas de Docker Hub por la red de las VMs; con un registry local se resolvería.</aside>
+</section>
+
+<!-- ===================== 14 Equipo ===================== -->
+<section class="screen" id="equipo" data-title="El equipo" data-wing="42,-36,0.8,350,0">
+  <div class="blob blob--amarillo" style="width:28vmax;height:28vmax;right:-12vmax;bottom:-13vmax" data-parallax="-50"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-anim>Quiénes somos</div>
+    <h2 class="title title--sm" data-anim>Tres hermanos,<br><span class="accent">una sola cocina</span></h2>
+    <div class="equipo">
+      <div class="integrantes">
+        <div class="card integrante" data-anim>
+          <div class="foto"><img src="assets/menu/pollo-frito-clasico.jpg" alt=""></div>
+          <div><div class="rol">Backend y CI</div><h3>[Integrante 1]</h3><p>svc-tienda (Medusa), pipeline de Tekton. Presenta la Demo 1.</p></div>
+        </div>
+        <div class="card integrante" data-anim>
+          <div class="foto"><img src="assets/menu/combo-hermanos.jpg" alt=""></div>
+          <div><div class="rol">Frontend y marca</div><h3>[Integrante 2]</h3><p>La tienda en Next.js y su diseño. Presenta el problema y la tienda.</p></div>
+        </div>
+        <div class="card integrante" data-anim>
+          <div class="foto"><img src="assets/menu/cubeta-familiar.jpg" alt=""></div>
+          <div><div class="rol">Plataforma y observabilidad</div><h3>[Integrante 3]</h3><p>Cocina, lealtad, clúster, GitOps y monitoreo. Presenta las Demos 2 y 3.</p></div>
+        </div>
+      </div>
+      <div class="futuro">
+        <div class="card" data-anim>
+          <h3>Con más presupuesto</h3>
+          <ul>
+            <li>Base de datos gestionada con réplica.</li>
+            <li>Entorno de staging antes de producción.</li>
+            <li>Pasarela de pago real.</li>
+            <li>Clúster en la nube con autoescalado de nodos.</li>
+            <li>Registry cerca del clúster: Demo 1 en menos de 3 min.</li>
+          </ul>
+        </div>
+        <div class="extras" data-anim>
+          <div class="eyebrow">Puntos extra</div>
+          <div class="chips">
+            <span class="chip chip--amarillo">App-of-Apps</span>
+            <span class="chip chip--amarillo">Sealed Secrets</span>
+            <span class="chip chip--amarillo">Tekton Dashboard</span>
+            <span class="chip chip--amarillo">HPA + k6</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notas">Cada quien dice su parte en una frase. Cerrar con lo que haríamos con más presupuesto: muestra que conocemos los límites de lo que construimos.</aside>
+</section>
+
+<!-- ===================== 15 Cierre ===================== -->
+<section class="screen screen--amarillo cierre" id="gracias" data-title="Gracias" data-wing="24,4,2.5,348,0">
+  <div class="hero-disc"></div>
+  <div class="orbit" aria-hidden="true">
+    <div class="orbit-ring">
+      <div class="foto" style="--a:30deg"><img src="assets/menu/brownie-con-helado.jpg" alt=""></div>
+      <div class="foto" style="--a:90deg"><img src="assets/menu/horchata.jpg" alt=""></div>
+      <div class="foto" style="--a:150deg"><img src="assets/menu/tiras-de-pollo.jpg" alt=""></div>
+      <div class="foto" style="--a:210deg"><img src="assets/menu/elote-asado.jpg" alt=""></div>
+      <div class="foto" style="--a:270deg"><img src="assets/menu/pay-de-limon.jpg" alt=""></div>
+      <div class="foto" style="--a:330deg"><img src="assets/menu/sandwich-de-pollo.jpg" alt=""></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-anim style="color:var(--carbon)">Buen provecho</div>
+      <h2 data-anim>¡Gra<span class="accent">cias!</span></h2>
+      <p class="slogan" data-anim style="font-size:1.3em;font-weight:600;margin-top:.6em">¿Preguntas? La tienda está abierta.</p>
+      <div class="contacto" data-anim>
+        <span>pollos.192.168.56.101.nip.io</span>
+        <span>github.com/AAGCAaron/Restaurante</span>
+        <span>github.com/AAGCAaron/pollos-gitops</span>
+      </div>
+    </div>
+  </div>
+  <aside class="notas">Repetir la frase: "una tienda que nunca deja de vender". Dejar la tienda abierta para que el profesor haga un pedido si quiere.</aside>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
