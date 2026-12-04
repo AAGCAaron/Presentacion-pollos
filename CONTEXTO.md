@@ -136,7 +136,7 @@ Las fuentes están en `vendor/fonts/`, así que **no dependen de internet**.
 
 ## 4. Guion de secciones
 
-Cada sección = 1 pantalla. "Quién" usa los integrantes de `AGENTS.md` §4.
+Cada sección = 1 pantalla. Quién presenta: **Int. 1 = David Sánchez** (backend y CI), **Int. 2 = Alfonso Zendejas** (frontend y marca), **Int. 3 = Aldo Gutiérrez** (plataforma y observabilidad). El guion palabra por palabra está en [PITCH.md](PITCH.md).
 
 | # | Sección | Quién | Contenido | Animación |
 |---|---|---|---|---|
@@ -152,7 +152,7 @@ Cada sección = 1 pantalla. "Quién" usa los integrantes de `AGENTS.md` §4.
 | 10 | **De commit a producción** | Int. 1 | `git push` → smee.io → gosmee → Tekton (clone → test → Kaniko → update-gitops) → commit `ci(svc): SHA` → Argo CD → pods. Imagen con tag = SHA, nunca `:latest`. Sync-waves | Paquete recorre el pipeline |
 | 11 | **Lo vemos todo** | Int. 3 | Métricas → Prometheus, logs → Alloy → Loki, trazas → Tempo, todo en Grafana; log ↔ traza con un clic. 6 alertas a Telegram. Comparación vs Proyecto 3 (Fluent Bit + OpenSearch + Jaeger) | Mensaje de Telegram entrante |
 | 12 | **Las demos** | Todos | Demo 1 (commit → producción), 2a (borrar `postgres-0`), 2b (self-heal), 3 (caos → Grafana → Loki → Tempo → Telegram) | Tarjetas con tiempos |
-| 13 | **Los números** | Int. 3 | Ver §5 | Contadores; alita da una vuelta |
+| 13 | **Los números** | Int. 2 | Ver §5 | Contadores; alita da una vuelta |
 | 14 | **El equipo y lo que sigue** | Todos | Roles · Con más presupuesto: BD gestionada con réplica, staging, pago real, nube con autoescalado de nodos | — |
 | 15 | **Gracias** | Todos | "¡Buen provecho!" · preguntas · links a los repos | Alita gigante al centro |
 
@@ -213,7 +213,7 @@ carga k6.
 
 ## 6. Pendientes antes de presentar
 
-- [ ] Nombres reales de los 3 integrantes (en `index.html`, secciones 01 y 14).
+- [x] Nombres reales de los 3 integrantes (en `index.html`, secciones 01 y 14).
 - [ ] Capturas reales en `assets/evidencias/` (opcional, para reemplazar
       mockups).
 - [ ] Tiempos del último ensayo (sección 13) si cambian.
