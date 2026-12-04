@@ -238,8 +238,8 @@ kubectl -n tienda delete pod postgres-0
 kubectl -n tienda scale deploy/svc-lealtad --replicas=5
 ```
 
-> "Argo CD lo marca OutOfSync y lo regresa a una, porque eso es lo que dice
-> Git. En este clúster, **Git manda**."
+> "Argo CD lo marca OutOfSync y en unos **cinco segundos** lo regresa a una,
+> porque eso es lo que dice Git. En este clúster, **Git manda**."
 
 🔔 **Si suena Telegram durante cualquier sección**, para un segundo y di:
 *"Ese es el clúster avisándonos de lo que rompimos al principio. Ahorita
@@ -301,6 +301,11 @@ desperdicies.
    errores, y cada uno trae su `trace_id`."*
 3. **Clic en el `trace_id` → Tempo**: *"Y esta es la petición exacta que
    falló: frontend, cocina, base de datos. Aquí está el span en rojo."*
+   Es la traza de **"¿Dónde está mi pedido?"** (`/pedido/:id`): muestra cada
+   tramo con su tiempo (medido: frontend 42 ms → cocina 9 ms → `SELECT` en
+   Postgres 1.3 ms). Si piden "la traza de un pedido", enseñen **esta**: cocina
+   es el servicio de **pedidos** del restaurante, dueño del ciclo de vida de
+   la orden (plan B de narrativa de la propuesta).
 4. **Telegram**: *"Y esto llegó solo, sin que nadie viera la pantalla:
    Errores5xxAltos, crítico, tienda, svc-cocina."*
 
@@ -382,7 +387,18 @@ cuestionado.
 | ¿Dónde están las contraseñas? | Cifradas con Sealed Secrets: en Git solo está la versión cifrada, que solo el clúster puede abrir. | Aldo |
 | ¿Por qué dos repositorios? | Para separar CI y CD: Tekton escribe solo en GitOps, así nunca dispara su propio webhook en bucle. | David |
 | ¿Por qué microservicios para algo tan chico? | Por la sección 07: la venta no depende de cocina ni de lealtad. Si fuera un monolito, la falla de hoy habría tirado la caja. | David |
+| ¿Por qué la traza del checkout de Medusa no llega hasta la BD? | Medusa no continúa el `traceparent` entrante, así que su parte sale como otra traza. La traza de un pedido de punta a punta la enseñamos con el seguimiento (`/pedido/:id`): frontend → cocina (pedidos) → Postgres. Con más tiempo: instrumentar el middleware de Medusa. | Aldo |
 | ¿Loki sin full-text no es una limitación? | Sí, y la elegimos: cuesta menos RAM y, como buscamos por servicio y nivel y saltamos a la traza, no lo necesitamos. | Aldo |
+
+---
+
+## ⚠️ No correr el HPA antes de la Demo 3
+
+La prueba del HPA (k6 con 50 usuarios) genera decenas de miles de trazas.
+Si se corre justo antes de la Demo 3, Tempo puede reiniciarse por memoria
+y el salto log → traza falla en vivo (pasó en el ensayo del 2026-12-04).
+El HPA va **al final**, como extra, o se muestra con la evidencia ya medida:
+2 → 5 réplicas, 34,635 peticiones y 0 % de fallas.
 
 ---
 

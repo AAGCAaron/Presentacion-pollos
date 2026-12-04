@@ -181,7 +181,7 @@ Medidos en el clúster (no son promesas de la propuesta).
 | Nodos | 3 Ready (master 3 GB, 2 workers 5 GB) | Manual técnico |
 | Kubernetes real | 1.31.14 sobre Rocky Linux 10.2 | Manual técnico |
 | `postgres-0` borrado → de vuelta | **~7 s**, con los pedidos intactos | Demo 2a probada |
-| Self-heal | `scale --replicas=5` → Argo CD lo regresa a 1 en < 1 min | Demo 2b |
+| Self-heal | `scale --replicas=5` → Argo CD lo regresa a 1 en ~5 s (medido el 2026-12-04) | Demo 2b |
 | Commit → producción (frontend) | **~10–11 min** (build con caché 9:20 + ~1 min de sync). Meta original < 2:30, no alcanzada: la red de las VMs baja capas de Docker Hub | Demo 1 |
 | Falla → alerta en Telegram | **~6 min** (`rate[5m]` + `for: 5m`, a propósito para no alertar por un error suelto) | Demo 3 |
 | RESOLVED tras el revert | ~5 min | Demo 3 |
